@@ -1,0 +1,265 @@
+[
+  {
+    "slug": "golden-temple",
+    "title": "Golden Temple",
+    "creator": "Leonxlnx",
+    "creator_url": "https://github.com/Leonxlnx",
+    "repo": "https://github.com/Leonxlnx/golden-temple",
+    "license": "MIT",
+    "year": "2026",
+    "duration": "1:10",
+    "kind": "work",
+    "category": "Environment",
+    "stack": ["three.js r186", "GLSL", "headless Chrome", "ffmpeg"],
+    "accent": ["#241a10", "#d9a441"],
+    "featured": true,
+    "blurb": [
+      "Ten shots of seven seconds each. Every shot opens on a macro close-up of one object — a roof bracket, a gold fitting, a koi turning under a lotus leaf — then pulls back to reveal the temple complex standing around it.",
+      "There are no models, no texture files and no HDRIs in the repository. About 31,000 lines of JavaScript generate 24.4 million triangles when the page loads, and every surface is a GLSL shader injected into three.js's physically based materials. The world is deterministic: a seeded generator means each load builds exactly the same scene.",
+      "Frames are rendered one at a time in headless Chrome, eight sub-frames per frame, which buys anti-aliasing, motion blur, soft sun shadows and noise-free ambient occlusion. The music is the only element that is not code."
+    ],
+    "specs": {
+      "Runtime": "three.js r186",
+      "Geometry": "24.4M triangles, generated at load",
+      "Source size": "~31,000 lines of JavaScript",
+      "Render": "Headless Chrome, 8 sub-frames per frame",
+      "Output": "1920×1080, 60 fps"
+    }
+  },
+  {
+    "slug": "shiomi-pier",
+    "title": "Shiomi Pier · 05:46 AM",
+    "creator": "shubhu121",
+    "creator_url": "https://github.com/shubhu121",
+    "repo": "https://github.com/shubhu121/shiomi-pier",
+    "license": "MIT",
+    "year": "2026",
+    "duration": "0:45",
+    "kind": "work",
+    "category": "Narrative",
+    "stack": ["three.js", "Canvas textures", "Web Audio", "Playwright", "ffmpeg"],
+    "accent": ["#101a22", "#7fa6b8"],
+    "featured": false,
+    "blurb": [
+      "Forty-five seconds at 05:46. You stand on a wet curb and watch the first bus of the morning pass; then the camera moves behind the driver, through the folding doors, and out toward the ferry pulling away from a pier that does not exist.",
+      "The bus, the passengers, the street and the harbour are geometry written in code. Canvas textures supply the signage and the upholstery. The motion of the axles drives the steering and the suspension, so the body leans where the road tells it to.",
+      "The diesel engine, wet tyres, stop bell, doors and harbour are synthesised with Web Audio. The exporter seeks the scene to each of its 1,350 frames and renders the same sound graph offline at 48 kHz, so picture and sound come from one deterministic source."
+    ],
+    "specs": {
+      "Runtime": "three.js, Canvas-generated textures",
+      "Frames": "1,350 (45 s at 30 fps)",
+      "Sound": "Web Audio, rendered offline at 48 kHz",
+      "Render": "Playwright + Chromium seek-and-capture",
+      "Output": "1920×1080, 30 fps, stereo"
+    }
+  },
+  {
+    "slug": "pdoom-video",
+    "title": "P(doom) — Lyric Video",
+    "creator": "mexicat",
+    "creator_url": "https://github.com/mexicat",
+    "repo": "https://github.com/mexicat/pdoom-video",
+    "license": "MIT",
+    "year": "2026",
+    "duration": "2:36",
+    "kind": "work",
+    "category": "Music",
+    "stack": ["TypeScript", "three.js", "headless Chrome", "ffmpeg"],
+    "accent": ["#1a1020", "#b06fd4"],
+    "featured": false,
+    "blurb": [
+      "A 2:36 lyric video with word-level karaoke typography: 56 TypeScript files, 22,290 lines, 17 scenes. Every frame is a deterministic function of song time, so the browser preview and the 4K export run identical scene logic. The 4K render takes roughly two and a half hours.",
+      "What makes the repository worth reading is the paperwork around the code. Five revisions of the treatment. A human acting as client. Separate instruction files for the agents that wrote each scene. Manual fixes to word timings after the first pass.",
+      "It is the most useful corrective in this collection to the 'one prompt, twelve hours, woke up to a film' story — the same project, documented honestly."
+    ],
+    "specs": {
+      "Language": "TypeScript",
+      "Source size": "56 files, 22,290 lines",
+      "Scenes": "17",
+      "Render": "Headless Chrome capture + ffmpeg encode",
+      "Output": "3840×2160, 60 fps"
+    }
+  },
+  {
+    "slug": "pdoom-p5",
+    "title": "P(doom) — p5.js Cut",
+    "creator": "John Heibel",
+    "creator_url": "https://github.com/JohnHeibel",
+    "repo": "https://github.com/JohnHeibel/PDoomVideo",
+    "license": "No license stated",
+    "year": "2026",
+    "duration": "2:36",
+    "kind": "work",
+    "category": "Music",
+    "stack": ["p5.js", "JavaScript"],
+    "accent": ["#101c14", "#7fc78a"],
+    "featured": false,
+    "blurb": [
+      "The same song, built in p5.js instead of three.js, and shipped with its own history intact: the repository keeps the first generation under legacy/ and the second as the main tree, so you can read exactly what changed between two full attempts at the same brief.",
+      "Nine chapter files and one render script. Where the three.js version treats the frame as a 3D scene graph, this one treats it as a drawing surface — which changes what the typography can do and what it costs to render.",
+      "Placed beside the other P(doom) project, these two are the most instructive pair here: same song, same model, same deadline, two entirely different architectural answers. Note the licence is not declared in the repository metadata."
+    ],
+    "specs": {
+      "Runtime": "p5.js",
+      "Structure": "9 chapter files + render script",
+      "Generations": "2 (legacy/ and main)",
+      "Licence": "Not identified in repo metadata"
+    }
+  },
+  {
+    "slug": "mg-styles-15",
+    "title": "15 Motion Styles",
+    "creator": "Vincentwei1021",
+    "creator_url": "https://github.com/Vincentwei1021",
+    "repo": "https://github.com/Vincentwei1021/mg-styles-15",
+    "license": "MIT",
+    "year": "2026",
+    "duration": "15 × 0:10",
+    "kind": "work",
+    "category": "Motion",
+    "stack": ["SVG", "Canvas", "WebGL", "three.js", "Blender", "ffmpeg"],
+    "accent": ["#1c1418", "#e0705a"],
+    "featured": false,
+    "blurb": [
+      "Fifteen ten-second films, one per style: line boil, isometric 2.5D, flat vector, 3D, cyberpunk HUD, collage, glassmorphism, Bauhaus, synthwave, pixel art, liquid motion.",
+      "The films are the shop window. The payload is everything else — a full prompt per style, complete source for each, a shared render harness, audio tooling and a review rubric. Most entries render a web page frame by frame in headless Chrome and join picture and audio in FFmpeg; one 3D entry uses Blender for the picture with a web layer for typography and grain.",
+      "Each original film went through two review and revision rounds, and the README says so plainly: a copied prompt is a starting condition, not a promise that the first output will match the showcase."
+    ],
+    "specs": {
+      "Films": "15 × 10 seconds",
+      "Render": "Headless Chrome frame capture + FFmpeg",
+      "Exception": "1 entry rendered in Blender with a web type layer",
+      "Revisions": "2 review rounds per film"
+    }
+  },
+  {
+    "slug": "claude-animation-base",
+    "title": "Clawd, Drawn by Hand",
+    "creator": "John Heibel",
+    "creator_url": "https://github.com/JohnHeibel",
+    "repo": "https://github.com/JohnHeibel/ClaudeAnimationBase",
+    "license": "MIT",
+    "year": "2026",
+    "duration": "Open-ended",
+    "kind": "work",
+    "category": "Character",
+    "stack": ["p5.js", "p5.brush", "ffmpeg"],
+    "accent": ["#1a1410", "#d98f5a"],
+    "featured": false,
+    "blurb": [
+      "A hand-painted drawing kit in p5.js and p5.brush, with a ready-made character: Clawd carries 31 acted emotions plus hats, emotes and dances. Claude storyboards the scene, paints every frame, reviews its own shots, then exports the MP4.",
+      "The interesting part is not the mascot. It is that a brush-stroked, painted look is reachable with no image model and no artist drawing anything by hand — the texture comes from a brush engine, and the performance comes from an emotion library.",
+      "The creator notes that higher reasoning effort produces more detailed scenes, and that rendering is slow without a dedicated GPU: start short."
+    ],
+    "specs": {
+      "Runtime": "p5.js + p5.brush",
+      "Character states": "31 emotions, plus hats, emotes, dances",
+      "Export": "MP4 via ffmpeg",
+      "Caveat": "Rendering is slow without a GPU"
+    }
+  },
+  {
+    "slug": "lemo-opuscar",
+    "title": "OPUSCAR 98",
+    "creator": "Lemomo (LemoLab)",
+    "creator_url": "https://github.com/lemomo-ai",
+    "repo": "https://github.com/lemomo-ai/lemo-opuscar",
+    "license": "Mixed: code MIT, docs CC BY-NC 4.0, films CC BY 4.0",
+    "year": "2026",
+    "duration": "6:31",
+    "kind": "work",
+    "category": "Narrative",
+    "stack": ["Canvas", "WebGL", "text-to-speech", "FFmpeg"],
+    "accent": ["#1e1710", "#c9974a"],
+    "featured": false,
+    "blurb": [
+      "Ninety-nine film styles across fifteen categories, each with a demo film made entirely in code — no video model anywhere in the pipeline. Every style is a STYLE.md that an agent follows, plus a finished short proving the style works.",
+      "The flagship piece is OPUSCAR 98: six and a half minutes in which one Clawd walks through all ninety-eight Best Picture winners, 1927 to 2025, each redrawn in a style that fits the film it is quoting.",
+      "It installs as a Claude Code plugin, or clones as a plain repository for other agents. Note that the licence is mixed — code, docs and demo films carry different terms, so check before reusing a specific asset."
+    ],
+    "specs": {
+      "Styles": "99 across 15 categories",
+      "Flagship": "OPUSCAR 98 — 6:31, 98 films referenced",
+      "Distributed as": "Claude Code plugin, or cloned repo",
+      "Licence": "Mixed — check per asset class"
+    }
+  },
+  {
+    "slug": "video-director",
+    "title": "Video Director",
+    "creator": "win4r",
+    "creator_url": "https://github.com/win4r",
+    "repo": "https://github.com/win4r/video-director",
+    "license": "MIT",
+    "year": "2026",
+    "duration": "Toolkit",
+    "kind": "toolkit",
+    "category": "Toolkit",
+    "stack": ["HTML", "Canvas", "SVG", "three.js", "GSAP", "Remotion"],
+    "accent": ["#12161c", "#8fa8c8"],
+    "featured": false,
+    "blurb": [
+      "Claude plans every beat into a timeline file, builds the film in HTML, Canvas, SVG, three.js, GSAP or Remotion, renders frame by frame to MP4, then measures what it cannot watch or hear.",
+      "Two QA scripts ship with it: one checks the render itself — duration, loudness, frame determinism — rather than trusting the model's opinion of its own output. That measurement step is the part most pipelines skip.",
+      "Requires ffmpeg and ffprobe plus Python 3 with numpy and Pillow; HTML films render through Node with Playwright and Chromium."
+    ],
+    "specs": {
+      "Produces": "Timeline file + rendered MP4",
+      "Runtimes": "HTML, Canvas, SVG, three.js, GSAP, Remotion",
+      "QA": "2 measurement scripts (ffmpeg, ffprobe)",
+      "Dependencies": "Node, Playwright, Chromium, Python 3"
+    }
+  },
+  {
+    "slug": "aixenix-ten-laws",
+    "title": "Ten Laws, Ten Ads",
+    "creator": "aixenix",
+    "creator_url": "https://github.com/aixenix",
+    "repo": "https://github.com/aixenix/aixenix-video-skills",
+    "license": "See repository",
+    "year": "2026",
+    "duration": "10 × 0:19–0:24",
+    "kind": "work",
+    "category": "Motion",
+    "stack": ["three.js", "EffectComposer", "GLSL", "ffmpeg"],
+    "accent": ["#161016", "#c86fa0"],
+    "featured": false,
+    "blurb": [
+      "Ten short ads, nineteen to twenty-four seconds each at 1920×1080 and 30 fps, where every piece is built on one hard visual law — a rule that creates the whole image and that the viewer can read, so the technique itself becomes the show.",
+      "All ten run on one bundled procedural-film pipeline: every frame is a pure function of time, rendered headless frame by frame, gated for determinism, then encoded with ffmpeg. Each ships with its own synthesised score.",
+      "The last bar of each film is a seamless loop, which makes these unusually practical for site backgrounds rather than only for feeds."
+    ],
+    "specs": {
+      "Pieces": "10 ads, 19–24 s each",
+      "Format": "1920×1080, 30 fps",
+      "Pipeline": "Shared procedural-film base, determinism-gated",
+      "Audio": "Synthesised score per piece"
+    }
+  },
+  {
+    "slug": "awesome-opus5-5-videos",
+    "title": "The Index of 703",
+    "creator": "yihui-dev",
+    "creator_url": "https://github.com/yihui-dev",
+    "repo": "https://github.com/yihui-dev/awesome-opus5-5-videos",
+    "license": "MIT",
+    "year": "2026",
+    "duration": "Catalog",
+    "kind": "index",
+    "category": "Index",
+    "stack": ["Canvas", "SVG", "GSAP", "three.js", "WebGL", "GLSL", "Web Audio"],
+    "accent": ["#141418", "#9a9ad0"],
+    "featured": false,
+    "blurb": [
+      "Seven hundred and three prompt entries, four hundred and eighteen of them paired with live remakes. Not a gallery — an index of prompt anatomy, with creator attribution and a route label for every entry: Canvas, SVG, GSAP, three.js, WebGL, GLSL, particles, Web Audio.",
+      "It is the broadest discovery surface in this field, and the reason a site like this one can exist at all: somebody already did the archaeology of who made what.",
+      "One caveat the project is careful about, and worth repeating — some entries preserve a public prompt or an original post rather than a complete reproducible project. Follow the creator link before treating any entry as evidence of a technique."
+    ],
+    "specs": {
+      "Entries": "703 prompts",
+      "With remakes": "418",
+      "Routes labelled": "Canvas, SVG, GSAP, three.js, WebGL, GLSL, particles, Web Audio",
+      "Caveat": "Not every entry is a reproducible project"
+    }
+  }
+]
