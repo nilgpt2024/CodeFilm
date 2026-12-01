@@ -17,7 +17,8 @@ re-hosted; the source project is the work.
 data/films.json   # the catalogue — the only file you edit to add an entry
 build.py          # static generator, standard library only
 assets/style.css  # site styling
-films/*.html      # generated per-entry pages
+films/*.html      # generated work pages
+tools/*.html      # generated tool / index pages
 index.html        # generated
 sitemap.xml       # generated
 robots.txt        # generated
@@ -37,6 +38,11 @@ library.
 Add an object to `data/films.json` with `slug`, `title`, `creator`,
 `creator_url`, `repo`, `license`, `year`, `duration`, `kind`, `category`,
 `stack`, `blurb`, `specs`, `accent` and `featured`, then run the build.
+`kind` is `work` (goes to `/films/`) or `toolkit` / `index` (goes to
+`/tools/`). Add `play: {"url": "..."}` only when the creator publishes a
+hosted web build; that entry then runs in an iframe on its page and appears
+under "Play it here" on the home page.
+
 Entries are only added when the repository is public, the license is stated,
 and the render pipeline is described by the creator.
 

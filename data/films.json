@@ -120,6 +120,7 @@
     "stack": ["SVG", "Canvas", "WebGL", "three.js", "Blender", "ffmpeg"],
     "accent": ["#1c1418", "#e0705a"],
     "featured": false,
+    "play": { "url": "https://vincentwei1021.github.io/mg-styles-15/" },
     "blurb": [
       "Fifteen ten-second films, one per style: line boil, isometric 2.5D, flat vector, 3D, cyberpunk HUD, collage, glassmorphism, Bauhaus, synthwave, pixel art, liquid motion.",
       "The films are the shop window. The payload is everything else — a full prompt per style, complete source for each, a shared render harness, audio tooling and a review rubric. Most entries render a web page frame by frame in headless Chrome and join picture and audio in FFmpeg; one 3D entry uses Blender for the picture with a web layer for typography and grain.",
@@ -172,6 +173,7 @@
     "stack": ["Canvas", "WebGL", "text-to-speech", "FFmpeg"],
     "accent": ["#1e1710", "#c9974a"],
     "featured": false,
+    "play": { "url": "https://lemomo-ai.github.io/lemo-opuscar/" },
     "blurb": [
       "Ninety-nine film styles across fifteen categories, each with a demo film made entirely in code — no video model anywhere in the pipeline. Every style is a STYLE.md that an agent follows, plus a finished short proving the style works.",
       "The flagship piece is OPUSCAR 98: six and a half minutes in which one Clawd walks through all ninety-eight Best Picture winners, 1927 to 2025, each redrawn in a style that fits the film it is quoting.",

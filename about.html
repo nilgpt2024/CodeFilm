@@ -3,18 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>About — Coded Cinema</title>
-<meta name="description" content="What Coded Cinema is, why these films are code rather than generated video, how entries are chosen and credited, and how to get one corrected.">
+<title>About — AI Film Hub</title>
+<meta name="description" content="What AI Film Hub is, why these films are code rather than generated video, how entries are chosen, credited and played, and how to submit or correct one.">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<link rel="canonical" href="https://film.suipce.com/about">
+<link rel="canonical" href="https://film.suipce.com/about.html">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Coded Cinema">
-<meta property="og:url" content="https://film.suipce.com/about">
-<meta property="og:title" content="About — Coded Cinema">
-<meta property="og:description" content="What Coded Cinema is, why these films are code rather than generated video, how entries are chosen and credited, and how to get one corrected.">
+<meta property="og:site_name" content="AI Film Hub">
+<meta property="og:url" content="https://film.suipce.com/about.html">
+<meta property="og:title" content="About — AI Film Hub">
+<meta property="og:description" content="What AI Film Hub is, why these films are code rather than generated video, how entries are chosen, credited and played, and how to submit or correct one.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="About — Coded Cinema">
-<meta name="twitter:description" content="What Coded Cinema is, why these films are code rather than generated video, how entries are chosen and credited, and how to get one corrected.">
+<meta name="twitter:title" content="About — AI Film Hub">
+<meta name="twitter:description" content="What AI Film Hub is, why these films are code rather than generated video, how entries are chosen, credited and played, and how to submit or correct one.">
 <meta name="theme-color" content="#0a0a0b">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230a0a0b'/><rect x='18' y='26' width='64' height='48' fill='none' stroke='%23d8a24a' stroke-width='6'/><circle cx='50' cy='50' r='7' fill='%23d8a24a'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,11 +27,12 @@
 </head>
 <body>
 <header class="masthead"><div class="wrap">
-  <a class="wordmark" href="./"><span class="dot"></span>Coded Cinema</a>
+  <a class="wordmark" href="./"><span class="dot"></span>AI Film Hub</a>
   <nav class="nav">
+    <a href="./#playable">Play</a>
     <a href="./#collection">Films</a>
-    <a href="./#toolkit">Toolkit</a>
-    <a href="./about">About</a>
+    <a href="./#tools">Tools</a>
+    <a href="./about.html">About</a>
     <a href="https://game.suipce.com/" rel="noopener">Games &nearr;</a>
   </nav>
 </div></header>
@@ -42,21 +43,26 @@
   <h1>An index, not a feed.</h1>
 </div></section>
 <div class="wrap"><div class="long">
-  <p>Coded Cinema collects short films that were written as programs. The screen is a web page; a headless browser renders it frame by frame; ffmpeg joins the frames and the audio into a file. The creators use three.js, Canvas, SVG, p5.js, WebGL shaders, Remotion or Blender scripts — but in every case the image is computed, not sampled from a diffusion model.</p>
+  <p>AI Film Hub collects films that were written as programs. The screen is a web page; a headless browser renders it frame by frame; ffmpeg joins the frames and the audio into a file. The creators use three.js, Canvas, SVG, p5.js, WebGL shaders, Remotion or Blender scripts — but in every case the image is computed, not sampled from a diffusion model.</p>
 
   <p>That distinction is the whole point of this site. A text-to-video model gives you a file. A code-rendered film gives you a file plus a reproducible world: you can re-render it at a different resolution, change one constant and shoot the scene again, read the shader that made the light, or fork it and make a different film. The repository is the work; the MP4 is one of its outputs.</p>
 
-  <h2>What gets listed</h2>
-  <p>Entries are chosen on three criteria, in this order. First, the film itself has to be worth watching — this is a cinema index before it is a technical one. Second, the code has to be readable: a repository that ships a treatment, shot list or revision history is worth more here than one that ships only a minified bundle. Third, the licence has to be stated, or its absence has to be stated plainly.</p>
+  <p>And because the work is a program, some of it can be executed. Where a creator published a hosted web build, this site runs it in place rather than sending you elsewhere — the entry is the film, not a description of it.</p>
 
-  <p>We do not list prompt screenshots, marketing claims about what a model can do, or videos whose source is unavailable. If a work exists only as a post, it goes to the index section rather than the collection.</p>
+  <h2>What gets listed</h2>
+  <p>Entries are chosen on three criteria, in this order. First, the work itself has to be worth watching — this is a cinema index before it is a technical one. Second, the code has to be readable: a repository that ships a treatment, shot list or revision history is worth more here than one that ships only a minified bundle. Third, the licence has to be stated, or its absence has to be stated plainly.</p>
+
+  <p>We do not list prompt screenshots, marketing claims about what a model can do, or videos whose source is unavailable. If a work exists only as a post, it goes under tools and indexes rather than into the collection.</p>
+
+  <h2>Tools, not just films</h2>
+  <p>Half of what makes this field move is the machinery: render harnesses, QA scripts that measure duration and frame determinism, style libraries, prompt indexes. Those are catalogued under Tools and given the same treatment as the films — what it does, who made it, what licence it carries.</p>
 
   <h2>Credit and licensing</h2>
-  <p>Every entry names its author and links to the original repository. Copyright stays with the creator; the licences differ per project, from MIT to mixed terms where code, documentation and demo films are released under separate conditions. The licence shown on each entry is the one declared by the project, not an interpretation — check it before reusing anything.</p>
+  <p>Every entry names its author and links to the original repository. Copyright stays with the creator; licences differ per project, from MIT to mixed terms where code, documentation and demo films are released under separate conditions. The licence shown on each entry is the one declared by the project, not an interpretation — check it before reusing anything. Playable entries load the creator's own hosted build; nothing is copied, re-encoded or re-hosted here.</p>
 
-  <p>If you are a creator and want an entry corrected, re-credited or removed, open an issue on the repository behind this site or write to the address in the footer of <a href="https://game.suipce.com/" style="color:var(--acc)">game.suipce.com</a>. Corrections are handled first; removal requests are handled without argument.</p>
+  <p>If you are a creator and want an entry corrected, re-credited or removed, open an issue on <a href="https://github.com/nilgpt2024/CodeFilm" style="color:var(--acc)">the repository behind this site</a>. Corrections are handled first; removal requests are handled without argument.</p>
 
   <h2>Who runs this</h2>
-  <p>The same person who runs <a href="https://game.suipce.com/" style="color:var(--acc)">AIGameHub</a>, a curated collection of AI-generated browser games. Both sites come from the same observation: the interesting thing about machine-made work is not that a machine made it, but whether the result is any good, and whether you can learn from how it was built.</p>
+  <p>The same person who runs <a href="https://game.suipce.com/" style="color:var(--acc)">AI Game Hub</a>, a curated collection of AI-generated browser games. Both sites come from the same observation: the interesting thing about machine-made work is not that a machine made it, but whether the result is any good, and whether you can learn from how it was built. This one is the film arm of that idea.</p>
 </div></div>
 </main>
