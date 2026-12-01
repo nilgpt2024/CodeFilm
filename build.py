@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Static site generator for AI Film Hub (film.suipce.com).
+"""Static site generator for CodeFilm (film.suipce.com).
 
 Reads data/films.json and writes index.html, films/<slug>.html for works,
 tools/<slug>.html for toolkits and indexes, about.html, sitemap.xml and
@@ -13,7 +13,7 @@ import re
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ROOT, "data", "films.json")
 SITE = "https://film.suipce.com"
-BRAND = "AI Film Hub"
+BRAND = "CodeFilm"
 GA_ID = "G-01QRSQTR81"
 DESC = ("A curated hub of films written as code — three.js, Canvas, p5.js and GLSL "
         "rendered frame by frame — plus the toolkits that make them. Playable entries run in place.")
@@ -28,7 +28,7 @@ HEAD = """<!DOCTYPE html>
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="{canonical}">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="AI Film Hub">
+<meta property="og:site_name" content="CodeFilm">
 <meta property="og:url" content="{canonical}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
@@ -47,7 +47,7 @@ HEAD = """<!DOCTYPE html>
 </head>
 <body>
 <header class="masthead"><div class="wrap">
-  <a class="wordmark" href="{home}"><span class="dot"></span>AI Film Hub</a>
+  <a class="wordmark" href="{home}"><span class="dot"></span>CodeFilm<span class="sub">AI-written, code-rendered</span></a>
   <nav class="nav">
     <a href="{home}#playable">Play</a>
     <a href="{home}#collection">Films</a>
@@ -60,7 +60,7 @@ HEAD = """<!DOCTYPE html>
 
 FOOT = """<footer class="foot"><div class="wrap">
   <div>
-    <div class="brand">AI Film Hub</div>
+    <div class="brand">CodeFilm <em>AI-written, code-rendered</em></div>
     <p class="lic" style="margin-top:12px">An index of films written as code, and the tools that make them. Every work is credited to its author and linked at source; licences differ per project and are stated on each entry. Copyright stays with the creators. Nothing is re-hosted.</p>
   </div>
   <nav>
@@ -277,7 +277,7 @@ def build():
 
     index_html = (
         HEAD.format(
-            title="AI Film Hub — Films Written as Code, Playable in the Browser",
+            title="CodeFilm — Films Written as Code by AI, Playable in the Browser",
             desc=DESC,
             canonical=SITE + "/",
             css="./assets/style.css",
@@ -412,7 +412,7 @@ def build():
 
         page = (
             HEAD.format(
-                title="{} — {} | AI Film Hub".format(film["title"], film["category"]),
+                title="{} — {} | CodeFilm".format(film["title"], film["category"]),
                 desc=film["blurb"][0][:158],
                 canonical="{}/{}".format(SITE, path_of(film)),
                 css="../assets/style.css",
@@ -486,8 +486,8 @@ def build():
     # ---------- about ----------
     about = (
         HEAD.format(
-            title="About — AI Film Hub",
-            desc="What AI Film Hub is, why these films are code rather than generated video, how entries are chosen, credited and played, and how to submit or correct one.",
+            title="About — CodeFilm",
+            desc="What CodeFilm is, why these films are code rather than generated video, how entries are chosen, credited and played, and how to submit or correct one.",
             canonical=SITE + "/about.html",
             css="./assets/style.css",
             home="./",
@@ -501,7 +501,7 @@ def build():
   <h1>An index, not a feed.</h1>
 </div></section>
 <div class="wrap"><div class="long">
-  <p>AI Film Hub collects films that were written as programs. The screen is a web page; a headless browser renders it frame by frame; ffmpeg joins the frames and the audio into a file. The creators use three.js, Canvas, SVG, p5.js, WebGL shaders, Remotion or Blender scripts — but in every case the image is computed, not sampled from a diffusion model.</p>
+  <p>CodeFilm collects films that were written as programs. The screen is a web page; a headless browser renders it frame by frame; ffmpeg joins the frames and the audio into a file. The creators use three.js, Canvas, SVG, p5.js, WebGL shaders, Remotion or Blender scripts — but in every case the image is computed, not sampled from a diffusion model.</p>
 
   <p>That distinction is the whole point of this site. A text-to-video model gives you a file. A code-rendered film gives you a file plus a reproducible world: you can re-render it at a different resolution, change one constant and shoot the scene again, read the shader that made the light, or fork it and make a different film. The repository is the work; the MP4 is one of its outputs.</p>
 
