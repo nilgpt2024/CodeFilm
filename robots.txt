@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://codecodefilm.suipce.com/sitemap.xml
+Sitemap: https://codefilm.suipce.com/sitemap.xml
