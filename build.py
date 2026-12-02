@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Static site generator for CodeFilm (film.suipce.com).
+"""Static site generator for CodeFilm (codefilm.suipce.com).
 
 Reads data/films.json and writes index.html, films/<slug>.html for works,
 tools/<slug>.html for toolkits and indexes, about.html, sitemap.xml and
@@ -12,7 +12,7 @@ import re
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ROOT, "data", "films.json")
-SITE = "https://film.suipce.com"
+SITE = "https://codefilm.suipce.com"
 BRAND = "CodeFilm"
 GA_ID = "G-01QRSQTR81"
 DESC = ("A curated hub of films written as code — three.js, Canvas, p5.js and GLSL "
