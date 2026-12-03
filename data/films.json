@@ -27,6 +27,36 @@
     }
   },
   {
+    "slug": "golden-line",
+    "title": "The Golden Line",
+    "creator": "Prasenjit Nayak",
+    "creator_url": "https://github.com/StarKnightt",
+    "repo": "https://github.com/StarKnightt/golden-line",
+    "license": "MIT",
+    "year": "2026",
+    "duration": "1:00",
+    "kind": "work",
+    "category": "Environment",
+    "stack": ["three.js", "WebGPU / TSL", "Web Audio", "Playwright + ffmpeg"],
+    "accent": ["#241a2c", "#e3a24b"],
+    "featured": false,
+    "play": {"url": "https://starknightt.github.io/golden-line/"},
+    "blurb": [
+      "An endless steam train runs through country that was invented rather than filmed — wheat, lakes, pine forest, tunnels, a stone viaduct, station towns whose names are generated — from golden hour down through sunset into blue hour, then back to gold again while the camera sits inside a tunnel. The whole ride is one self-contained HTML file of about 1.8 MB, three.js on WebGPU, loading nothing from outside itself.",
+      "The world is a seeded sequence of set pieces rather than one long track. Workers build the ground in 200 m chunks, streamed 2.5 km ahead of the locomotive and 1.1 km behind it; a floating origin steps forward every 1,024 m so nothing visibly jumps; a compute pass walks about 90,000 candidate cells per frame and appends the survivors to indirect draw lists, so grass, wheat and three levels of trees are placed by cell and stay put when the camera cuts. Steam is born in world space with closed-form motion, which lets a cut rebuild 7.2 seconds of plume in one step, and a single sun drives four shadow cascades out to 650 m.",
+      "About 23,000 lines of JavaScript across 107 files in src/, and no image, model or audio file behind any of it — the soundtrack is synthesised at load inside a worker, with each rail clack scheduled as an axle crosses a joint. The 60-second film in the repository is not a screen recording: a harness drives the running build, draws every frame at 3840×2160 and encodes at 60 fps. It needs a desktop GPU and a current Chrome or Edge, and the author lists the faults that remain instead of hiding them."
+    ],
+    "specs": {
+      "Runtime": "three.js on WebGPU (TSL), Vite",
+      "Source": "~23,000 lines of JS across 107 files",
+      "World": "200 m chunks, streamed 2.5 km ahead",
+      "Assets": "None — no textures, models or audio",
+      "Cameras": "5 shots, cab, auto-director",
+      "Performance": "6.8 ms median, RTX 4060, 1080p",
+      "Film": "60 s, 3840×2160 per frame, 60 fps"
+    }
+  },
+  {
     "slug": "shiomi-pier",
     "title": "Shiomi Pier · 05:46 AM",
     "creator": "shubhu121",
